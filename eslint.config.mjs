@@ -14,8 +14,6 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     "test-results/**",
     "playwright-report/**",
-    // Separate prototype app with its own toolchain.
-    "zasluzimvec/**",
   ]),
 ]);
 
